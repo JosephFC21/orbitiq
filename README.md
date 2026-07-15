@@ -6,6 +6,10 @@ NORAD ID, propagated with SGP4 (satellite.js) in a Web Worker, rendered over a
 NASA Blue Marble / Black Marble Earth with a real solar-ephemeris terminator
 and GMST-locked geography.
 
+## Demo
+
+https://github.com/user-attachments/assets/07bcbcae-defe-4380-93ea-0e576caaa710
+
 ## Data honesty rules (non-negotiable)
 
 1. **No field is ever fabricated.** Every value is a verbatim upstream field,

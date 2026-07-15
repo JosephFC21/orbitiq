@@ -1,0 +1,7 @@
+*.tsbuildinfo
+.cache/
+.dev-captures/
+.next/
+next-env.d.ts
+node_modules/
+*.log

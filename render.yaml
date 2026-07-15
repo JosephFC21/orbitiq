@@ -1,0 +1,16 @@
+# Render.com blueprint — deploys OrbitIQ as a single free web service.
+# In the Render dashboard: New → Blueprint → point at this repo, and this file
+# configures everything. The app needs a persistent Node server (the catalog
+# route keeps an in-process + disk cache and returns a payload larger than
+# serverless-function limits), which is exactly what a Render web service is.
+services:
+  - type: web
+    name: orbitiq
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+    healthCheckPath: /
